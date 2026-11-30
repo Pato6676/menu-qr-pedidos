@@ -207,7 +207,7 @@
     stack.push(api);
     lockScroll();
     document.body.appendChild(overlay);
-    requestAnimationFrame(function () { overlay.classList.add('open'); sheet.focus({ preventScroll: true }); });
+    requestAnimationFrame(function () { overlay.classList.add('open'); if (!sheet.contains(document.activeElement)) sheet.focus({ preventScroll: true }); });
     return api;
   };
 
