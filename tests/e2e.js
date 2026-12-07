@@ -106,7 +106,7 @@ async function run(browser, name, ctxOpts, base) {
   await page.click('.cart .btn--wa');
   await page.waitForSelector('.confirm__big');
   const wa = await page.evaluate(() => window.__wa);
-  ok(wa.length === 1 && /^https:\/\/wa\.me\/5215500000000\?text=/.test(wa[0]), 'abre wa.me con el número configurado');
+  ok(wa.length === 1 && /^https:\/\/wa\.me\/528123773646\?text=/.test(wa[0]), 'abre wa.me con el número configurado');
   const msg = decodeURIComponent(wa[0].split('text=')[1]);
   console.log('--- mensaje ---\n' + msg + '\n---------------');
   ok(msg.includes('Juan Pérez') && msg.includes('Combo Pareja') && msg.includes('TOTAL') && msg.includes('Portón negro') && msg.includes('cambio'), 'ticket completo');

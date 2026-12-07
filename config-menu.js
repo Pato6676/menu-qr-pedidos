@@ -31,7 +31,7 @@ window.CONFIG_MENU = {
 
   /* ---------- 3. WHATSAPP PARA PEDIDOS ---------- */
   // Solo dígitos con lada de país. México: 52 + 10 dígitos (ej. 5215512345678 o 525512345678).
-  whatsapp: "5215500000000",
+  whatsapp: "528123773646",
 
   /* ---------- 4. MONEDA Y HORARIOS ---------- */
   moneda: { codigo: "MXN", locale: "es-MX" },
